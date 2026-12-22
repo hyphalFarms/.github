@@ -11,7 +11,11 @@ A strand of mycelium can grow toward a new food source or join a nearby branch. 
 
 ![Concept diagram. A break isolates the far end of a single path. With a loop, a second path still connects the two ends.](./network.svg)
 
-In [hyphalSim](https://github.com/hyphalFarms/hyphalSim), we plan to give two simulated networks the same growth budget, allow loops in only one and compare how many food sources each can still reach after the same cut.
+We gave two simulated networks the same growth budget and cut them in the same place. In [hyphalSim’s seed 42 example](https://github.com/hyphalFarms/hyphalSim#example-run), the network with loops reached **21 of 24 targets** after regrowth. The branching tree reached **14**.
+
+We ran the same simulation with the cut 60 units farther right. The tree finished ahead, **22 to 20**.
+
+[Try a different cut in hyphalSim](https://github.com/hyphalFarms/hyphalSim#compare-branching-with-and-without-fusion)
 
 ## Public projects
 
